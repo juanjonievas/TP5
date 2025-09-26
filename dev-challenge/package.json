@@ -1,0 +1,12 @@
+{
+  "name": "dev-challenge",
+  "version": "1.0.0",
+  "description": "<img\r   style=\"padding: 1em\"\r   src=\"https://flybondi.com/assets/images/logo.svg\" height=\"80\" \r />",
+  "main": "bump-dates.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
